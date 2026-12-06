@@ -8,6 +8,10 @@
     <link rel="stylesheet" href="css/style.css">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        #sister-project .overlay a::after { content: ""; position: absolute; inset: 0; }
+        #sister-project .portfolio-image:focus-within .overlay { opacity: 1; }
+    </style>
 </head>
 <body>
     <header class="header">
@@ -118,6 +122,21 @@
             </div>
         
             <div class="portfolio-grid">
+                <div class="portfolio-card" id="sister-project">
+                    <div class="portfolio-image">
+                        <img src="images/sister-dashboard.webp" alt="SISTER dashboard showing device status and facility monitoring menus">
+                        <div class="overlay">
+                            <a href="images/sister-equipment.webp" aria-label="View the SISTER Equipment Facility screenshot"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-meta">
+                            <span class="category">INTERNAL WEB APPLICATION</span>
+                        </div>
+                        <h3><a href="images/sister-equipment.webp">SISTER Equipment Facility</a></h3>
+                    </div>
+                </div>
+
                 <div class="portfolio-card">
                     <div class="portfolio-image">
                         <img src="images/arjuna.png" alt="Percetakan Arjuna E-Commerce">
@@ -137,14 +156,14 @@
                     <div class="portfolio-image">
                         <img src="images/inventori.png" alt="Inventory Management">
                         <div class="overlay">
-                            <a href="https://github.com/Verlando-AN/manajemen_inventory"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
                     <div class="portfolio-content">
                         <div class="portfolio-meta">
                             <span class="category">WEB APPLICATION</span>
                         </div>
-                        <h3><a href="https://github.com/Verlando-AN/manajemen_inventory">Inventory Management System</a></h3>
+                        <h3><a href="#">Inventory Management System</a></h3>
                     </div>
                 </div>
         
@@ -185,7 +204,6 @@
             <div class="resume-item">
                 <div class="year-node">2025</div>
                 <h4>Final Year Project <span>Teknokrat University</span></h4>
-                <p><time datetime="2025-96">Juny 2025</time> – Agust 2025 · Project</p>
                 <p>Managed database architecture and developed server-side logic and REST APIs for a printing service e-commerce system.</p>
             </div>
 
